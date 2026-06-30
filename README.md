@@ -7,6 +7,10 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
 ![Re](https://img.shields.io/badge/RE-8CAAE6?style=for-the-badge&logo=re&logoColor=white)
 
+##  Структура проекта
+- **Анализ поездок на такси (обезличенный).ipynb**. Содержит блоки обработки, анализа данных и рекомендаций для бизнеса;
+- **Папка images**. Содержит скриншоты и описание построенного по результатам работы дашборда (Datalens).
+
 
 ## 📌 Описание проекта
 В рамках тестового задания был предоставлен CSV-файл с реестром заявок и поездок на такси сотрудников компании.
